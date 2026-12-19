@@ -1,0 +1,13 @@
+{
+  "name": "be-smart-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Be Smart — сайт освітнього центру англійської мови (статичний сайт для GitHub Pages)",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/build.mjs --check-only"
+  },
+  "engines": { "node": ">=18" }
+}

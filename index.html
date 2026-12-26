@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffefa">
+  <title>Be Smart — школа англійської мови у Вінниці та онлайн</title>
+  <meta name="description" content="Англійська для дітей, підлітків і дорослих у Вінниці та онлайн. Програми Be Smart, Speaking Club, тест та запис на пробне заняття.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="./fonts/onest-cyrillic.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="./fonts/onest-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body id="top">
+<a href="#main" class="skip"><span data-i18n data-en="Skip to content">До змісту</span></a>
+<header class="head">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg viewBox="0 0 54 50" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true"><path fill="#244BFF" d="M23 2C10 2 1 10 1 22c0 8 4 13 10 17l-1 9 12-6C35 42 45 34 45 22S36 2 23 2Z"/><path d="M12 24c2 10 18 11 21-1" stroke="white" stroke-width="3.4" stroke-linecap="round"/><path fill="#FFD338" d="m43 0 3.2 8.1L54 11l-7.8 3.2L43 22l-3.1-7.8L32 11l7.9-2.9z"/></svg>Be Smart</a>
+    <nav id="nav">
+      <a href="#courses"><span data-i18n data-en="Courses">Програми</span></a>
+      <a href="#about"><span data-i18n data-en="About us">Про нас</span></a>
+      <a href="#schedule"><span data-i18n data-en="Schedule">Розклад</span></a>
+      <a href="#teachers"><span data-i18n data-en="Teachers">Викладачі</span></a>
+      <a href="#reviews"><span data-i18n data-en="Reviews">Відгуки</span></a>
+      <a href="#centers"><span data-i18n data-en="Contact">Контакти</span></a>
+    </nav>
+    <div class="tools">
+      <div class="lang"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg><button type="button" data-lang="ua" lang="uk" aria-pressed="true">UA</button><span>/</span><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div>
+      <a href="#booking" class="btn btn-primary"><span data-i18n data-en="Book a lesson">Записатися</span></a>
+      <button type="button" id="navToggle" aria-controls="nav" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 16h18"/></svg><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg><span class="sr"><span data-i18n data-en="Menu">Меню</span></span></button>
+    </div>
+  </div>
+  <div id="scrollProgress"></div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-body">
+    <div class="intro">
+      <div class="location"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span data-i18n data-en="Vinnytsia">Вінниця</span><b></b><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8c6-5 14-5 20 0M5 12c4-4 10-4 14 0m-11 4c2-2 6-2 8 0M12 20h.01"/></svg><span data-i18n data-en="Online">Онлайн</span></div>
+      <h1><span data-i18n data-en="English">Англійська,</span><br><span data-i18n data-en="you’ll love">якою хочеться</span><br><em><span data-i18n data-en="speaking">говорити</span><svg class="swash" viewBox="0 0 400 36" fill="none" aria-hidden="true"><path d="M6 26Q133 -4 392 12Q252 9 115 30" stroke="#ffcd28" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></em><em>.</em></h1>
+      <p><span data-i18n data-en="English classes for kids, teens and adults. Start speaking from your very first lesson.">Школа англійської мови для дітей, підлітків і дорослих. Говоримо з першого заняття.</span></p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#booking"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg><span data-i18n data-en="Book a trial lesson">Пробне заняття</span></a>
+        <button type="button" class="btn btn-ghost" data-quiz><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 5 5 5M5 14 16 3q1-1 2 0l3 3q1 1 0 2L10 19l-7 2Z"/><path d="M15 21h6"/></svg><span data-i18n data-en="Check my level">Визначити рівень</span></button>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg class="sun" viewBox="0 0 600 575"><path fill="#FFD335" d="M63 516C-30 410 7 235 120 141 210 66 420-27 509 72 612 186 622 427 488 535 383 621 147 610 63 516Z"/></svg>
+      <svg class="motion" viewBox="0 0 110 84" fill="none"><path d="M46 63 9 52m52-12L37 10m52 23L87 6" stroke="currentColor" stroke-linecap="round" stroke-width="7"/></svg>
+      <img class="portrait" fetchpriority="high" src="./img/student.webp" width="1122" height="1402" alt="">
+      <div class="hello"><svg viewBox="0 0 200 140"><path d="M147 108Q198 93 193 51C188 10 112-7 59 10 6 26-14 68 23 98Q49 120 111 115L152 135Z" stroke-linejoin="round" fill="white" stroke="#101631" stroke-width="3.5"/></svg><b>Hello!</b></div>
+      <svg class="flag" viewBox="0 0 126 104"><defs><clipPath id="cloth"><path d="M8 19Q35 1 63 13T118 9V83Q94 99 63 87T8 93Z"/></clipPath></defs>
+        <path d="M8 19Q35 1 63 13T118 9V83Q94 99 63 87T8 93Z" fill="none" stroke="white" stroke-width="13" stroke-linejoin="round"/>
+        <g clip-path="url(#cloth)"><rect width="126" height="104" fill="#1733A2"/><path d="M3 12Q60 39 125 92M0 99Q40 59 126 1" stroke="white" stroke-width="17" fill="none"/><path d="M3 12Q60 39 125 92M0 99Q40 59 126 1" stroke="#f63346" stroke-width="7" fill="none"/><path d="M63 0v104M0 61Q32 35 63 49T128 41" stroke="white" stroke-width="28" fill="none"/><path d="M63 0v104M0 61Q32 35 63 49T128 41" stroke="#f63346" stroke-width="16" fill="none"/></g>
+      </svg>
+      <svg class="flight" viewBox="0 0 240 232" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M11 217C93 225 152 119 100 106 56 95 60 174 132 133Q162 117 178 66" stroke-dasharray="8 10" stroke-width="3"/>
+        <path d="m140 33 89-24-32 81-19-34-38-23Z" fill="white" stroke-width="4"/><path d="m178 56 51-47-63 39 1 28 13-16" fill="#ffda38" stroke-width="3.7"/>
+      </svg>
+      <svg class="spark" viewBox="0 0 78 82"><path fill="white" stroke="currentColor" stroke-width="4" stroke-linejoin="round" d="M38 3q-2 36-34 39 33 0 34 36 3-34 36-36Q42 37 38 3Z"/></svg>
+    </div>
+  </div>
+</section>
+<div class="ticker">
+  <div class="ribbon" aria-hidden="true"><div><svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>Speaking Club<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>English for Kids<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>English for Teens<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>English for Adults<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>Online & Offline<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>Be Smart</div><div><svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>Speaking Club<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>English for Kids<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>English for Teens<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>English for Adults<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>Online & Offline<svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg>Be Smart</div></div>
+  <button type="button" id="pause" aria-pressed="false"><span class="sr"><span data-i18n data-en="Pause animations">Пауза анімації</span></span></button>
+</div>
+
+<section class="section wrap" id="courses">
+  <div class="title"><h2><span data-i18n data-en="Choose your">Обери свою</span> <em><span data-i18n data-en="course">програму</span></em></h2>
+  <button type="button" class="link" data-quiz><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 5 5 5M5 14 16 3q1-1 2 0l3 3q1 1 0 2L10 19l-7 2Z"/><path d="M15 21h6"/></svg><span data-i18n data-en="English level quiz">Тест на рівень англійської</span></button></div>
+  <div id="coursesOut" class="cards4">
+    <button type="button" class="program" data-course="kids"><span class="image"><img loading="lazy" decoding="async" src="./img/kids.jpg" alt="" ></span><strong><span data-i18n data-en="Kids">Дітям</span><b>+</b></strong><span data-i18n data-en="Games, stories and first conversations">Ігри, історії та перші діалоги</span></button>
+    <button type="button" class="program" data-course="teens"><span class="image"><img loading="lazy" decoding="async" src="./img/teens.jpg" alt="" ></span><strong><span data-i18n data-en="Teens">Підліткам</span><b>+</b></strong><span data-i18n data-en="Music, videos and real conversations">Музика, відео та живе спілкування</span></button>
+    <button type="button" class="program" data-course="adults"><span class="image"><img loading="lazy" decoding="async" src="./img/adults.jpg" alt="" ></span><strong><span data-i18n data-en="Adults">Дорослим</span><b>+</b></strong><span data-i18n data-en="For work, travel and everyday life">Для роботи, подорожей і щоденних справ</span></button>
+    <button type="button" class="program" data-course="club"><span class="image"><img loading="lazy" decoding="async" src="./img/club.jpg" alt="" ></span><strong><span data-i18n data-en="Speaking Club">Speaking Club</span><b>+</b></strong><span data-i18n data-en="Films and news with a native speaker">Кіно й новини з носієм мови</span></button>
+  </div>
+</section>
+
+<section class="section wash" id="about">
+  <div class="wrap split">
+    <div class="stack">
+      <img loading="lazy" decoding="async" src="./img/notes.jpg" alt="" class="paper">
+      <img loading="lazy" decoding="async" src="./img/conversation.jpg" alt="" id="formatPhoto">
+      <div class="sticker">Be Smart <svg class="star" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6" stroke="currentColor" stroke-width="6.2"/></svg></div>
+    </div>
+    <div>
+      <h2><span data-i18n data-en="Learning at">Як вчимося у</span> <em>Be Smart</em></h2>
+      <p class="lead"><span data-i18n data-en="Start with a conversation. We act out everyday situations, listen to dialogues and practise new vocabulary with Cambridge and Pearson materials.">Англійська починається з розмови. Розігруємо ситуації з життя, слухаємо діалоги та закріплюємо нові слова з матеріалами Cambridge і Pearson.</span></p>
+      <div id="formats" class="seg"><button type="button" data-format="conversation" aria-pressed="true" aria-controls="panel-conversation"><span data-i18n data-en="Group classes">У групі</span></button><button type="button" data-format="pair" aria-pressed="false" aria-controls="panel-pair"><span data-i18n data-en="One-to-one">Індивідуально</span></button><button type="button" data-format="online" aria-pressed="false" aria-controls="panel-online"><span data-i18n data-en="Online">Онлайн</span></button></div>
+      <div class="formatText" aria-live="polite"><p id="panel-conversation" ><span data-i18n data-en="Meet classmates, practise in pairs and get used to different voices. We match groups by age and English level.">Знайомимося, працюємо в парах і вчимося слухати різні голоси. Групу підбираємо за віком і рівнем англійської.</span></p><p id="panel-pair" hidden><span data-i18n data-en="Spend more time on what matters to you, from a tricky topic at school to a conversation you want to have on your next trip.">Більше часу на те, що важливо саме тобі. Можна розібрати складну тему зі школи або відрепетирувати розмову перед подорожжю.</span></p><p id="panel-online" hidden><span data-i18n data-en="Join from home. Work live with a teacher, ask questions and try out new expressions in a conversation.">Підключайся з дому. Працюй з викладачем наживо, став запитання та одразу випробовуй нові фрази в діалозі.</span></p></div>
+      <a class="btn btn-primary" href="#schedule"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg><span data-i18n data-en="View schedule">Подивитися розклад</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" id="schedule">
+  <div class="title"><h2><span data-i18n data-en="Class">Розклад</span> <em><span data-i18n data-en="schedule">занять</span></em></h2><p><span data-i18n data-en="Kyiv time">Час за Києвом</span></p></div>
+    <div id="schedBanner" class="banner" role="status"></div>
+    <form method="post" id="filters" class="filters" aria-label="Фільтри розкладу" data-i18n-attr="aria-label:sch.filters">
+      <label class="f" id="teacherFilter" hidden><span data-i18n="f.teacher">Викладач</span><select name="teacher" id="flTeacher"></select></label>
+      <label class="f"><span data-i18n="f.audience">Вікова група</span><select name="audience" id="flAud"></select></label>
+      <label class="f"><span data-i18n="f.format">Формат</span><select name="format" id="flFormat"></select></label>
+      <label class="f"><span data-i18n="f.center">Центр</span><select name="center" id="flCenter"></select></label>
+      <label class="f"><span data-i18n="f.level">Рівень</span><select name="level" id="flLevel"></select></label>
+      <button type="reset" class="btn btn-ghost btn-sm" data-i18n="sch.reset">Скинути</button>
+    </form>
+    <div class="viewbar">
+      <div class="seg" role="group" aria-label="Вигляд розкладу" data-i18n-attr="aria-label:sch.viewaria">
+        <button type="button" data-view="week" aria-pressed="true" data-i18n="sch.week">Тиждень</button>
+        <button type="button" data-view="list" aria-pressed="false" data-i18n="sch.list">Список</button>
+      </div>
+      <div class="weeknav" id="weekNav">
+        <button type="button" class="btn btn-ghost btn-sm" id="wkPrev" ><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg><span class="sr"><span data-i18n data-en="Earlier">Раніше</span></span></button>
+        <span id="wkLabel" aria-live="polite"></span>
+        <button type="button" class="btn btn-ghost btn-sm" id="wkNext" ><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span class="sr"><span data-i18n data-en="Later">Далі</span></span></button>
+      </div>
+    </div>
+    <div id="schedOut" aria-live="polite"></div>
+</section>
+
+<section class="section wash" id="teachers">
+  <div class="wrap">
+    <div class="title"><h2><span data-i18n data-en="Our">Наші</span> <em><span data-i18n data-en="teachers">викладачі</span></em></h2><p id="demoTeam"><span data-i18n data-en="Sample profiles">Демонстраційні профілі</span></p></div>
+    <div class="cards4" id="teachersOut"></div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+   <div class="wrap title"><h2><span data-i18n data-en="English">Англійська</span> <em><span data-i18n data-en="in action">в дії</span></em></h2><p><span data-i18n data-en="Illustrative classroom photos">Ілюстрації форматів навчання</span></p></div>
+   <div class="gallery">
+     <button type="button" class="shot" data-photo="0"><img loading="lazy" decoding="async" src="./img/together.jpg" alt="" ><b><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></b><span class="sr"><span data-i18n data-en="Teamwork">Робота в команді</span></span></button>
+     <button type="button" class="shot" data-photo="1"><img loading="lazy" decoding="async" src="./img/writing.jpg" alt="" ><b><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></b><span class="sr"><span data-i18n data-en="Independent practice">Самостійна практика</span></span></button>
+     <button type="button" class="shot" data-photo="2"><img loading="lazy" decoding="async" src="./img/smile.jpg" alt="" ><b><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></b><span class="sr"><span data-i18n data-en="At the board">Відповіді біля дошки</span></span></button>
+     <button type="button" class="shot" data-photo="3"><img loading="lazy" decoding="async" src="./img/reading.jpg" alt="" ><b><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></b><span class="sr"><span data-i18n data-en="Reading together">Спільне читання</span></span></button>
+     <button type="button" class="shot" data-photo="4"><img loading="lazy" decoding="async" src="./img/study.jpg" alt="" ><b><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></b><span class="sr"><span data-i18n data-en="Online class">Заняття онлайн</span></span></button>
+   </div>
+</section>
+
+<section id="reviews" class="section wrap">
+  <div class="title"><h2><span data-i18n data-en="Student">Відгуки</span> <em><span data-i18n data-en="reviews">учнів</span></em></h2><p id="revSummary"></p></div>
+    <div id="revOut" class="cards3"></div>
+    <details class="formbox">
+      <summary data-i18n="rev.write">Залишити відгук</summary>
+      <form method="post" id="reviewForm" novalidate>
+        <fieldset class="f">
+          <legend data-i18n="rev.rating">Оцінка</legend>
+          <div class="stars-in">
+            <label><input type="radio" name="rating" value="1"><span>1</span></label>
+            <label><input type="radio" name="rating" value="2"><span>2</span></label>
+            <label><input type="radio" name="rating" value="3"><span>3</span></label>
+            <label><input type="radio" name="rating" value="4"><span>4</span></label>
+            <label><input type="radio" name="rating" value="5"><span>5</span></label>
+          </div>
+          <span class="err" data-err="rating"></span>
+        </fieldset>
+        <label class="f"><span data-i18n="rev.name">Ім’я, яке побачать інші</span><input name="display_name" maxlength="60" autocomplete="nickname"><span class="err" data-err="display_name"></span></label>
+        <label class="f"><span data-i18n="rev.text">Ваш відгук</span><textarea name="text" rows="4" maxlength="1000"></textarea><span class="err" data-err="text"></span></label>
+        <label class="check"><input type="checkbox" name="consent"><span><span data-i18n="rev.consent">Погоджуюсь на публікацію відгуку після перевірки та на обробку даних згідно з</span> <a href="#privacy" data-open-privacy data-i18n="privacy.link">політикою конфіденційності</a></span></label>
+        <span class="err" data-err="consent"></span>
+        <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-primary" type="submit" data-i18n="rev.send">Надіслати на перевірку</button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </details>
+</section>
+
+<section id="booking" class="section cobalt">
+  <div class="wrap booking">
+    <div class="invitation">
+      <h2><span data-i18n data-en="Start with a">Почнемо з</span> <em><span data-i18n data-en="trial lesson">пробного?</span></em></h2>
+      <p><span data-i18n data-en="Choose a date and time. If you can’t find a suitable class, suggest a time that works for you.">Обери зручну дату та час. Якщо не знайшлося вільного заняття, запропонуй свій варіант.</span></p>
+      <div class="contactLinks"><a class="hotline"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 17v3a2 2 0 0 1-2 2C10 21 3 14 2 5c0-1 1-2 2-2h3q1-0.1 1.4 1l1.4 4q.3.8-.4 1.5L8 11q2 4 5 5l1.5-1.5q.6-.6 1.5-.3l4 1.4Q21 16 21 17Z"/></svg><span></span></a><a class="insta" rel="noopener" target="_blank"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7"/></svg>Instagram</a></div>
+      <figure><img loading="lazy" decoding="async" src="./img/together.jpg" alt="" ><figcaption>Let’s speak!</figcaption></figure>
+    </div>
+    <div class="bookbox">
+    <div id="bookBanner" class="banner" role="status"></div>
+    <div id="bookSuccess" class="success" hidden tabindex="-1">
+      <h3 id="bkTitleOk">Заявку збережено</h3>
+      <p><span data-i18n="bk.okText">Ми зв’яжемося з вами обраним способом.</span> </p><p><span data-i18n="bk.code">Код вашого запису:</span> <strong id="bookCode"></strong></p>
+      <p class="muted" data-i18n="bk.okKeep">Збережіть код — він потрібен, щоб скасувати запис.</p>
+      <button class="btn btn-ghost" type="button" id="bookAgain" data-i18n="bk.again">Нова заявка</button>
+    </div>
+    <form method="post" id="bookForm" novalidate>
+      <fieldset>
+        <legend data-i18n="bk.s1">1. Заняття</legend>
+        <div class="grid2">
+          <label class="f"><span data-i18n="f.center">Центр</span><select name="center" id="bkCenter"></select></label>
+          <label class="f"><span data-i18n="f.format">Формат</span><select name="format" id="bkFormat"></select></label>
+          <label class="f"><span data-i18n="f.audience">Вікова група</span><select name="audience" id="bkAud" aria-required="true"></select><span class="err" data-err="audience"></span></label>
+          <label class="f teacher-choice" id="teacherChoice" hidden><span data-i18n="f.teacher">Викладач</span><select name="teacher" id="bkTeacher"></select></label>
+        </div>
+        <div id="quickDays"></div><label class="f"><span data-i18n="bk.date">Дата заняття</span><input type="date" name="lesson_date" id="bkDate" aria-required="true"><span class="date-hint" data-i18n="bk.dateHint">Оберіть дату — покажемо вільний час</span><span class="err" data-err="lesson_date"></span></label>
+        <label class="f"><span data-i18n="bk.lesson">Вільний час</span><select name="lesson" id="bkLesson" aria-required="true"></select><span class="err" data-err="lesson"></span></label>
+        <label class="f" id="prefWrap" hidden><span data-i18n="bk.pref">Коли вам зручно?</span><input name="preferred" maxlength="200" data-i18n-attr="placeholder:bk.prefph" placeholder="Наприклад, будні після 18:00"><span class="err" data-err="preferred"></span></label>
+        <div id="shareSlot" hidden>
+          <button type="button" id="copySlot" class="link"><span data-i18n data-en="Copy request for Instagram">Скопіювати запит для Instagram</span></button>
+          <p id="copyStatus" role="status"></p>
+          <textarea readonly hidden rows="4" id="slotText" aria-label="Instagram"></textarea>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend data-i18n="bk.s2">2. Контакти</legend>
+        <div class="grid2">
+          <label class="f"><span data-i18n="bk.name">Ім’я та прізвище учня</span><input name="name" autocomplete="name" maxlength="100" aria-required="true"><span class="err" data-err="name"></span></label>
+          <label class="f"><span data-i18n="bk.phone">Номер телефону</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+380 XX XXX XX XX" aria-required="true"><span class="err" data-err="phone"></span></label>
+          <label class="f"><span data-i18n="bk.method">Як з вами зв’язатися</span>
+            <select name="method"><option value="call" data-i18n="m.call">Телефонний дзвінок</option><option value="telegram" data-i18n="m.tg">Telegram</option><option value="viber" data-i18n="m.viber">Viber</option><option value="sms" data-i18n="m.sms">SMS</option></select></label>
+          <label class="f"><span data-i18n="bk.email">Електронна пошта (необов’язково)</span><input name="email" type="email" autocomplete="email" maxlength="120"><span class="err" data-err="email"></span></label>
+        </div>
+        <div id="guardianWrap" hidden>
+          <label class="f"><span data-i18n="bk.guardian">Ім’я батька, матері або законного представника</span><input name="guardian" autocomplete="off" maxlength="100"><span class="err" data-err="guardian"></span></label>
+          <p class="muted" data-i18n="bk.guardianNote">Для неповнолітніх вкажіть телефон батьків або законного представника.</p>
+        </div>
+      </fieldset>
+      <label class="check"><input type="checkbox" name="consent"><span><span data-i18n="bk.consent">Погоджуюсь на обробку персональних даних згідно з</span> <a href="#privacy" data-open-privacy data-i18n="privacy.link">політикою конфіденційності</a><span id="guardianConsent" hidden> <span data-i18n="bk.guardianConsent">Підтверджую, що я є батьком/матір’ю або законним представником учня.</span></span></span></label>
+      <span class="err" data-err="consent"></span>
+      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn btn-primary" type="submit" id="bkSubmit" data-i18n="bk.send">Записатися</button>
+      <div class="form-status" role="status" aria-live="polite"></div>
+    </form>
+    <details class="formbox">
+      <summary data-i18n="cx.title">Скасувати запис</summary>
+      <p class="muted" data-i18n="cx.note">Змінити час можна, скасувавши запис і створивши новий. Правила скасування визначає центр.</p>
+      <form method="post" id="cancelForm" novalidate>
+        <div class="grid2">
+          <label class="f"><span data-i18n="cx.code">Код запису</span><input name="code" maxlength="12" autocomplete="off"><span class="err" data-err="code"></span></label>
+          <label class="f"><span data-i18n="bk.phone">Номер телефону</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+380 XX XXX XX XX"><span class="err" data-err="phone"></span></label>
+        </div>
+        <button class="btn btn-ghost" type="submit" data-i18n="cx.send">Скасувати запис</button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </details>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section wrap split">
+  <div><h2><span data-i18n data-en="Common">Часті</span> <em><span data-i18n data-en="questions">запитання</span></em></h2>
+    <p class="lead"><span data-i18n data-en="Have another question? Send us a message on Instagram or give us a call.">Щось іще? Напиши нам в Instagram або зателефонуй.</span></p>
+    <a class="insta link" rel="noopener" target="_blank"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7"/></svg>@be_smart_centre</a>
+  </div>
+  <div class="questions">
+    <details name="questions"><summary><span data-i18n data-en="Which course should I choose?">Як вибрати програму?</span></summary><p><span data-i18n data-en="Start with your age group. Our quick quiz gives you a starting point. A teacher can assess your speaking skills in a trial lesson and help you choose a format.">Почни з вікової групи. Якщо вагаєшся між рівнями, пройди короткий тест. На пробному занятті викладач допоможе уточнити рівень і підібрати формат.</span></p></details>
+    <details name="questions"><summary><span data-i18n data-en="How can I book a lesson?">Як записатися на заняття?</span></summary><p><span data-i18n data-en="Choose a time in the schedule or call the centre. While the website is in demo mode, contact us by phone or Instagram to book.">Вибери заняття в розкладі або зателефонуй до центру. Поки на сайті діє деморежим, запис доступний за телефоном або через Instagram.</span></p></details>
+    <details name="questions"><summary><span data-i18n data-en="Can I study from another city?">Чи можна навчатися з іншого міста?</span></summary><p><span data-i18n data-en="Yes. Select the online format. All times are shown in Kyiv time. You’ll need a device with a camera, microphone and a stable internet connection.">Так, обери онлайн-формат. Час у розкладі вказано за Києвом. Для уроку підготуй пристрій із камерою, мікрофоном та стабільним інтернетом.</span></p></details>
+    <details name="questions"><summary><span data-i18n data-en="How much do classes cost?">Скільки коштує навчання?</span></summary><p><span data-i18n data-en="Prices depend on the course and format. Ask the administrator for a quote by phone or Instagram before your first lesson.">Вартість залежить від програми й формату. Уточни ціну в адміністратора за телефоном або в Instagram до першого заняття.</span></p></details>
+    <details name="questions"><summary><span data-i18n data-en="How do I reschedule?">Як змінити час заняття?</span></summary><p><span data-i18n data-en="For a website booking, open “Cancel booking”, enter your phone and booking code, then choose a new time after cancellation. If you booked directly, contact the administrator.">Для онлайн-запису відкрий «Скасувати запис», введи номер телефону та код підтвердження й обери новий час після скасування. Якщо домовлялися напряму, зв’яжися з адміністратором.</span></p></details>
+    <details class="formbox"><summary data-i18n="ask.title">Не знайшли відповідь? Поставте запитання</summary>
+      <form method="post" id="askForm" novalidate>
+        <div class="grid2">
+          <label class="f"><span data-i18n="bk.name2">Ваше ім’я</span><input name="name" autocomplete="name" maxlength="100"><span class="err" data-err="name"></span></label>
+          <label class="f"><span data-i18n="ask.contact">Телефон або e-mail</span><input name="contact" autocomplete="off" maxlength="120"><span class="err" data-err="contact"></span></label>
+        </div>
+        <label class="f"><span data-i18n="ask.msg">Запитання</span><textarea name="message" rows="3" maxlength="1000"></textarea><span class="err" data-err="message"></span></label>
+        <label class="check"><input type="checkbox" name="consent"><span><span data-i18n="bk.consent">Погоджуюсь на обробку персональних даних згідно з</span> <a href="#privacy" data-open-privacy data-i18n="privacy.link">політикою конфіденційності</a></span></label>
+        <span class="err" data-err="consent"></span>
+        <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-primary" type="submit" data-i18n="ask.send">Надіслати запитання</button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </details>
+  </div>
+</section>
+
+<section id="centers" class="section wash">
+  <div class="wrap">
+    <h2><span data-i18n data-en="Find">Де нас</span> <em><span data-i18n data-en="us">знайти</span></em></h2>
+    <div id="centersOut"></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="bottom">
+      <div><a class="brand" href="#top"><svg viewBox="0 0 54 50" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true"><path fill="#244BFF" d="M23 2C10 2 1 10 1 22c0 8 4 13 10 17l-1 9 12-6C35 42 45 34 45 22S36 2 23 2Z"/><path d="M12 24c2 10 18 11 21-1" stroke="white" stroke-width="3.4" stroke-linecap="round"/><path fill="#FFD338" d="m43 0 3.2 8.1L54 11l-7.8 3.2L43 22l-3.1-7.8L32 11l7.9-2.9z"/></svg>Be Smart</a><p class="signature">Become a better version<br>of yourself!</p></div>
+      <nav><a href="#courses"><span data-i18n data-en="Courses">Програми</span></a>
+      <a href="#about"><span data-i18n data-en="About us">Про нас</span></a>
+      <a href="#schedule"><span data-i18n data-en="Schedule">Розклад</span></a>
+      <a href="#teachers"><span data-i18n data-en="Teachers">Викладачі</span></a>
+      <a href="#reviews"><span data-i18n data-en="Reviews">Відгуки</span></a>
+      <a href="#centers"><span data-i18n data-en="Contact">Контакти</span></a><a href="#faq">FAQ</a></nav>
+      <div id="footContacts"></div>
+    </div>
+    <div class="legal"><span>© Be Smart</span><button type="button" data-open-privacy><span data-i18n data-en="Privacy">Конфіденційність</span></button></div>
+  </div>
+</footer>
+<a id="backTop" href="#top" class="round"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg><span class="sr"><span data-i18n data-en="Back to top">Нагору</span></span></a>
+<dialog id="courseDialog" aria-labelledby="courseName"><button class="round close" type="button" data-close><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg><span class="sr"><span data-i18n data-en="Close">Закрити</span></span></button><div id="courseBody"></div></dialog>
+<dialog id="quiz" aria-labelledby="quizTitle"><button class="round close" type="button" data-close><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg><span class="sr"><span data-i18n data-en="Close">Закрити</span></span></button><div id="quizBody" aria-live="polite"></div></dialog>
+<dialog id="viewer" aria-labelledby="caption"><button class="round close" type="button" data-close><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg><span class="sr"><span data-i18n data-en="Close">Закрити</span></span></button><img alt="" id="largePhoto"><div class="viewerBar"><button type="button" class="round" id="prevPic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg><span class="sr"><span data-i18n data-en="Back">Назад</span></span></button><strong id="caption" aria-live="polite"></strong><button type="button" class="round" id="nextPic"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span class="sr"><span data-i18n data-en="Next">Далі</span></span></button></div></dialog>
+<dialog id="privacy" aria-labelledby="privTitle">
+  <div class="dlg">
+    <h2 id="privTitle" data-i18n="priv.title">Політика конфіденційності (чернетка)</h2>
+    <p class="banner show" data-i18n="priv.draft">Це чернетка-заготовка. Власник сайту має перевірити її та вказати реальні дані оператора й порядок звернень до запуску. Це не юридична консультація.</p>
+    <h3 data-i18n="priv.h1">Оператор</h3><p data-i18n="priv.t1">[Вкажіть назву, контакти та реквізити власника сайту].</p>
+    <h3 data-i18n="priv.h2">Які дані ми збираємо</h3><p data-i18n="priv.t2">Ім’я, номер телефону, вікову категорію учня, спосіб зв’язку, обране заняття; за потреби — e-mail, ім’я батьків або законного представника; для відгуків — оцінку, текст і відображуване ім’я.</p>
+    <h3 data-i18n="priv.h3">Навіщо</h3><p data-i18n="priv.t3">Щоб зв’язатися з вами щодо пробного заняття чи запису, відповісти на запитання та, після перевірки, опублікувати відгук.</p>
+    <h3 data-i18n="priv.h4">Зберігання та сповіщення</h3><p data-i18n="priv.t4">Дані зберігаються в базі даних, яку налаштував власник сайту. Працівникам центру надходить сповіщення в Telegram із мінімально потрібною інформацією.</p>
+    <h3 data-i18n="priv.h5">Ваші права та звернення</h3><p data-i18n="priv.t5">[Вкажіть, як користувач може попросити доступ, виправлення чи видалення даних, і строки відповіді].</p>
+    <button class="btn btn-primary" type="button" id="privClose" data-i18n="priv.close">Закрити</button>
+  </div>
+</dialog>
+
+<noscript><p class="wrap" style="padding:1rem">Для запису та розкладу потрібен JavaScript. / JavaScript is required for booking and the schedule.</p></noscript>
+<script src="./js/site-config.js"></script>
+<script src="./js/data.js"></script>
+<script src="./js/i18n.js"></script>
+<script src="./js/app.js"></script>
+<script src="./js/experience.js"></script>
+</body>
+</html>
